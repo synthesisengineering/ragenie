@@ -1,10 +1,12 @@
-# Ragenie
+<img src="docs/ragenie.svg" width="72" height="72" alt="">
+
+# Synthesis Ragenie
 
 Ragenie is becoming an independent AI agent harness built around durable work.
 Its architectural center is the project: memory, decisions, evidence, policy,
 coordination, and handoffs survive individual conversations and model changes.
 
-The synthesis work system will be native to Ragenie, but never dependent on it.
+The Synthesis Work System will be native to Ragenie, but never dependent on it.
 The underlying contract remains open and vendor-neutral so other harnesses can
 implement the same work system without privileged access to this codebase.
 
@@ -45,7 +47,7 @@ The current docs distinguish between two things:
 The earlier architecture treated Ragenie as an agentic extension to
 [Ragbot](https://github.com/synthesisengineering/ragbot). The new direction is
 larger and independent: Ragenie is a harness in its own right, with the
-[synthesis work system](https://synthesiswork.org/) built into its runtime.
+[Synthesis Work System](https://synthesiswork.org/) built into its runtime.
 
 Ragbot remains a separate, chat-led runtime in the same ecosystem. The projects
 can share formats, libraries, and lessons when doing so produces a clear result,
@@ -95,7 +97,7 @@ The service APIs are available on ports 8001 through 8005. See the
 
 - [Ragenie website](https://ragenie.ai/)
 - [The Synthesis Manifesto](https://synthesiswork.org/manifesto/)
-- [The synthesis work system](https://synthesiswork.org/)
+- [The Synthesis Work System](https://synthesiswork.org/)
 - [Ragbot](https://github.com/synthesisengineering/ragbot)
 - [Synthesis Coding](https://synthesiscoding.org/)
 
