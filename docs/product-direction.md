@@ -1,4 +1,4 @@
-# Ragenie product direction
+# Synthesis Ragenie product direction
 
 **Status:** Direction decided; architecture charter not yet written
 
@@ -14,7 +14,7 @@ should retain its memory, decisions, evidence, policies, and handoffs when a
 conversation ends, a model changes, a machine is replaced, or another person
 takes over.
 
-The synthesis work system is native to Ragenie. It is not an optional layer
+The Synthesis Work System is native to Ragenie. It is not an optional layer
 installed after the agent runtime. At the same time, the underlying work-system
 contract remains open and vendor-neutral so other harnesses can implement it
 without depending on Ragenie.
@@ -107,7 +107,7 @@ configuration or assuming one person's machine layout.
 **Exit evidence:** a fresh-machine setup reaches a working project, exercises a
 real tool, persists state, and resumes from that state in a new session.
 
-### 3. Native synthesis work system
+### 3. Native Synthesis Work System
 
 Integrate session context, policy, gates, coordination, lifecycle, and doctors
 as coherent product behavior. Personal policy is authored through supported
@@ -161,7 +161,7 @@ clear result. Ragenie's architecture and release path are independent.
 
 ## Non-goals
 
-- Making the synthesis work system depend on Ragenie
+- Making the Synthesis Work System depend on Ragenie
 - Wrapping one model provider and calling the wrapper a harness
 - Presenting the existing microservices platform as the new harness
 - Preserving an earlier architecture solely because code already exists
@@ -170,6 +170,6 @@ clear result. Ragenie's architecture and release path are independent.
 ## Related work
 
 - [The Synthesis Manifesto](https://synthesiswork.org/manifesto/)
-- [The synthesis work system](https://synthesiswork.org/)
+- [The Synthesis Work System](https://synthesiswork.org/)
 - [Current backend quick start](quickstart.md)
 - [First-generation architecture record](../projects/active/ragenie-architecture/README.md)
